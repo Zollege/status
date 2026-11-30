@@ -4,17 +4,17 @@
     "url": "https://zql.zollege.com/api/5fcaa0e04289f50021ae2b3b?apiKey=f83707c1-2f29-4946-9a47-530e1242fb0e&format=json",
     "icon": "https://icons.duckduckgo.com/ip3/zql.zollege.com.ico",
     "slug": "website-start-dates",
-    "status": "down",
-    "uptime": "99.51%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.98%",
+    "status": "up",
+    "uptime": "99.50%",
+    "uptimeDay": "99.29%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.95%",
     "uptimeYear": "99.47%",
     "time": 746,
-    "timeDay": 728,
-    "timeWeek": 914,
-    "timeMonth": 968,
-    "timeYear": 841,
+    "timeDay": 869,
+    "timeWeek": 938,
+    "timeMonth": 971,
+    "timeYear": 842,
     "dailyMinutesDown": {
       "2025-12-02": 17,
       "2025-12-10": 153,
@@ -48,7 +48,7 @@
       "2026-10-20": 117,
       "2026-10-27": 15,
       "2026-11-14": 10,
-      "2026-11-30": 0
+      "2026-11-30": 10
     }
   },
   {
